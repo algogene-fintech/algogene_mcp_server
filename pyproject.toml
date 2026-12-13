@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel>=0.42.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algogene-mcp-server"
+version = "0.1.9"
+authors = [
+  { name = "ALGOGENE", email = "support@algogene.com" }
+]
+description = "Algogene MCP Server - A Python package for MCP server functionality"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.31.0",
+  "mcp>=1.2.0"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.scripts]
+algogene-mcp-server = "algogene_mcp_server.main:main"
+
+[project.urls]
+Homepage = "https://www.algogene.com"
+Repository = "https://github.com/algogene-fintech/algogene_mcp_server"
+Documentation = "https://www.algogene.com/TechDoc"
+
+[tool.setuptools.packages.find]
+include = ["algogene_mcp_server*"]
