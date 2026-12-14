@@ -1,0 +1,11 @@
+{
+  "name": "algogene",
+  "description": "ALGOGENE quant trading MCP server: market data, 20+ yrs tick-data backtesting, portfolio optimization, order execution across 30+ brokers",
+  "version": "0.1.9",
+  "author": { "name": "ALGOGENE FINANCIAL TECHNOLOGY COMPANY LIMITED" },
+  "homepage": "https://www.algogene.com",
+  "repository": "https://github.com/algogene-fintech/algogene_mcp_server",
+  "license": "MIT",
+  "keywords": ["trading", "quant", "backtest", "market-data", "finance", "mcp"],
+  "mcpServers": "./mcp.json"
+}

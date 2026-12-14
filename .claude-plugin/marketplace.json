@@ -1,0 +1,17 @@
+{
+  "name": "algogene-mcp",
+  "owner": { "name": "ALGOGENE FINANCIAL TECHNOLOGY COMPANY LIMITED" },
+  "metadata": {
+    "description": "ALGOGENE trading MCP server - install with /plugin marketplace add algogene-fintech/algogene_mcp_server",
+    "version": "0.1.9"
+  },
+  "plugins": [
+    {
+      "name": "algogene",
+      "description": "ALGOGENE quant trading MCP server: market data, backtesting, portfolio optimization, broker-connected trading",
+      "source": "./",
+      "category": "finance",
+      "tags": ["trading", "quant", "backtest", "market-data"]
+    }
+  ]
+}

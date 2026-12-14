@@ -1,0 +1,14 @@
+{
+  "name": "algogene",
+  "version": "0.1.9",
+  "mcpServers": {
+    "algogene": {
+      "command": "uvx",
+      "args": ["algogene-mcp-server"],
+      "env": {
+        "ALGOGENE_USER": "${ALGOGENE_USER}",
+        "ALGOGENE_API_KEY": "${ALGOGENE_API_KEY}"
+      }
+    }
+  }
+}

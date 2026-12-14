@@ -1,0 +1,28 @@
+# Smithery configuration - https://smithery.ai
+# Builds the ALGOGENE MCP server as a stdio MCP server.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    title: ALGOGENE credentials
+    properties:
+      algogeneUser:
+        type: string
+        title: ALGOGENE User ID
+        description: Your ALGOGENE user ID (from your algogene.com account)
+      algogeneApiKey:
+        type: string
+        title: ALGOGENE API Key
+        description: Your ALGOGENE API key (algogene.com -> user settings)
+    required:
+      - algogeneUser
+      - algogeneApiKey
+  commandFunction: |-
+    (config) => ({
+      "command": "python",
+      "args": ["-m", "algogene_mcp_server.main"],
+      "env": {
+        "ALGOGENE_USER": config.algogeneUser,
+        "ALGOGENE_API_KEY": config.algogeneApiKey
+      }
+    })
