@@ -66,6 +66,15 @@ You can obtain your ALGOGENE user ID and API key after registration at [algogene
 
 
 
+## Install as an Agent Skill
+
+One command installs this server as a skill for Claude Code, Cursor, Codex, Copilot, Gemini CLI, Cline, OpenClaw, VS Code, Zed and 20+ other agents:
+
+```bash
+npx skills add algogene-fintech/algogene_mcp_server
+```
+
+
 ## Running the Server
 
 1. Start the Server:
