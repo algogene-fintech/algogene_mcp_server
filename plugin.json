@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "algogene",
+  "displayName": "ALGOGENE Trading MCP",
+  "version": "0.1.9",
+  "description": "ALGOGENE quant trading MCP server: market data, 20+ yrs tick-data backtesting, portfolio optimization, order execution across 30+ brokers",
+  "author": {
+    "name": "ALGOGENE FINANCIAL TECHNOLOGY COMPANY LIMITED",
+    "url": "https://www.algogene.com"
+  },
+  "homepage": "https://www.algogene.com",
+  "repository": "https://github.com/algogene-fintech/algogene_mcp_server",
+  "license": "MIT",
+  "keywords": ["trading", "quant", "backtest", "market-data", "finance", "mcp", "algogene", "algo-trading", "broker"]
+}
